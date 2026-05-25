@@ -1,9 +1,9 @@
 # C++ Date-to-Day Calculator
 
-### 📂 Archive Note (1st Semester Project)
+### Archive Note (1st Semester Project)
 > **Note:** This repository is part of my foundational archive. This project was originally developed **approximately 2 years ago during my 1st semester** as a computer science student. I am uploading it now to establish a complete timeline of my growth as a developer. 
 > 
-> ✨ **More projects from my subsequent semesters (including advanced algorithms, AI simulations, and graphics tools) will be uploaded to this profile soon.**
+> **More projects from my subsequent semesters (including advanced algorithms, AI simulations, and graphics tools) will be uploaded to this profile soon.**
 
 ---
 
